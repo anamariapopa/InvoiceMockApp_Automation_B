@@ -1,0 +1,6 @@
+{
+  "Name": "InvoiceMockApp_Automation_B",
+  "ProjectType": "Process",
+  "Description": "Automation with volatile selectors.",
+  "MainFile": "Main.xaml"
+}
